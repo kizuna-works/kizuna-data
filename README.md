@@ -13,7 +13,7 @@ Kintone プラグイン「マップビュー for Kintone」が、住所からお
 | `map-view/v1/place/`・`map-view/v1/postal/` | [GeoNames](https://www.geonames.org/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja) |
 
 - Contains Royal Mail data © Royal Mail copyright and database right 2026
-- 元データを加工しています（町丁目の代表点の計算、項目の抜き出し、座標の丸め）。
+- 元データを加工しています（町丁目の代表点の計算、項目の抜き出し、座標の丸め、都市名と国の対応表・町名のローマ字の対応表の作成）。
 - 位置は代表点です。正確な位置を保証するものではありません。
 
 ## お問い合わせ
